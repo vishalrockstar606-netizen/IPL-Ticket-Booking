@@ -39,3 +39,8 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+document.addEventListener("DOMContentLoaded", function () {
+    const demo = document.getElementById("demo");
+
+    demo.textContent = "The Indian Premier League (IPL) is an exciting T20 cricket tournament featuring 10 teams. Fans enjoy thrilling matches, talented players, and exciting cricket action during IPL 2026.";
+});
