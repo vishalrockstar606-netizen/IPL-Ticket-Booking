@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Ticket Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>IPL 2026</h2>
+
+            <ul>
+                <li><a href="#matches">Matches</a></li>
+                <li><a href="#booking">Book Ticket</a></li>
+                <li><a href="#mybookings">My Bookings</a></li>
+                <li><a href="#guidelines">Guidelines</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Experience The Stadium Energy Live!</h1>
+
+        <p>Book your IPL 2026 tickets and enjoy the excitement of cricket.</p>
+
+        <a href="#matches">
+            <button>View Schedule</button>
+        </a>
+
+        <a href="#booking">
+            <button>Book Ticket</button>
+        </a>
+    </section>
+
+    <section id="about">
+        <h2>About IPL 2026</h2>
+
+        <p>
+            The Indian Premier League is one of the most exciting
+            cricket tournaments in the world.
+        </p>
+
+        <h3>Popular Teams</h3>
+        <ul>
+            <li>Chennai Super Kings</li>
+            <li>Mumbai Indians</li>
+            <li>Royal Challengers Bengaluru</li>
+            <li>Kolkata Knight Riders</li>
+            <li>Sunrisers Hyderabad</li>
+            <li>Rajasthan Royals</li>
+            <li>Delhi Capitals</li>
+            <li>Punjab Kings</li>
+            <li>Lucknow Super Giants</li>
+            <li>Gujarat Titans</li>
+        </ul>
+
+        <h3>Major Match Venues</h3>
+        <ul>
+            <li>M. Chinnaswamy Stadium, Bengaluru</li>
+            <li>Wankhede Stadium, Mumbai</li>
+            <li>MA Chidambaram Stadium, Chennai</li>
+            <li>Eden Gardens, Kolkata</li>
+            <li>Narendra Modi Stadium, Ahmedabad</li>
+        </ul>
+    </section>
+
+    <section id="matches">
+        <h2>IPL 2026 Match Schedule</h2>
+
+        <label for="teamFilter">Filter by Team:</label>
+        <select id="teamFilter">
+            <option value="all">All Teams</option>
+            <option value="CSK">Chennai Super Kings</option>
+            <option value="MI">Mumbai Indians</option>
+            <option value="RCB">Royal Challengers Bengaluru</option>
+            <option value="KKR">Kolkata Knight Riders</option>
+        </select>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Match Number</th>
+                    <th>Teams</th>
+                    <th>Date & Time</th>
+                    <th>Venue</th>
+                    <th>General</th>
+                    <th>Premium</th>
+                    <th>VIP</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>RCB vs CSK</td>
+                    <td>Example Date - 7:30 PM</td>
+                    <td>Bengaluru</td>
+                    <td>₹1000</td>
+                    <td>₹2500</td>
+                    <td>₹5000</td>
+                    <td><a href="#booking">Book</a></td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>MI vs KKR</td>
+                    <td>Example Date - 7:30 PM</td>
+                    <td>Mumbai</td>
+                    <td>₹1200</td>
+                    <td>₹3000</td>
+                    <td>₹6000</td>
+                    <td><a href="#booking">Book</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+   
+<section id="booking">
+
+    <h2>Book Your IPL Tickets</h2>
+
+    <div class="booking-container">
+
+        <form>
+            <label for="match">Select Match:</label>
+            <select id="match" name="match" required>
+                <option value="">Choose Match</option>
+                <option value="RCB vs CSK">RCB vs CSK</option>
+                <option value="MI vs KKR">MI vs KKR</option>
+            </select>
+
+            <br><br>
+
+            <label for="stand">Stand Category:</label>
+            <select id="stand" name="stand" required>
+                <option value="">Choose Stand</option>
+                <option value="General">General</option>
+                <option value="Premium">Premium</option>
+                <option value="VIP">VIP</option>
+            </select>
+
+            <br><br>
+
+            <label for="quantity">Number of Tickets:</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="10" required>
+
+            <br><br>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <br><br>
+
+            <button type="submit">Confirm Booking</button>
+        </form>
+
+        <div id="summary">
+            <h2>Booking Summary</h2>
+
+            <div class="summary-card">
+                <p><strong>Selected Match:</strong> RCB vs CSK</p>
+                <p><strong>Stand Category:</strong> General</p>
+                <p><strong>Ticket Price:</strong> ₹1000</p>
+                <p><strong>Quantity:</strong> 1</p>
+                <p><strong>Total Amount:</strong> ₹1000</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
