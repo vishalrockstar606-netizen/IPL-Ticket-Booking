@@ -1,0 +1,253 @@
+/* IPL Website Theme */
+
+:root {
+    --primary: #0b1f4d;
+    --accent: #ff6b00;
+    --background: #f4f6fb;
+    --text: #222222;
+}
+
+/* Basic Page Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+/* Navigation Bar */
+
+header {
+    background-color: var(--primary);
+    padding: 18px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: var(--accent);
+}
+/* Hero Section */
+
+#home {
+    background: linear-gradient(135deg, #0b1f4d, #174a91);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#home h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+#home button {
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#home button:hover {
+    background-color: #e65c00;
+}
+/* Section Styling */
+
+section {
+    padding: 50px 40px;
+    margin: 20px auto;
+}
+
+section h2 {
+    color: var(--primary);
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+section h3 {
+    color: var(--primary);
+    margin: 20px 0 10px;
+}
+
+#about ul {
+    margin-left: 30px;
+}
+/* Match Schedule Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    background-color: var(--primary);
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #eef2ff;
+}
+
+table a {
+    color: var(--accent);
+    font-weight: bold;
+    text-decoration: none;
+}
+/* Booking Form */
+
+form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+form button {
+    width: 100%;
+    padding: 13px;
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #e65c00;
+}
+/* Booking Summary */
+
+.summary-card {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+    border-left: 5px solid var(--accent);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Stadium Guidelines */
+
+.guideline-card {
+    background-color: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+/* Footer */
+
+footer {
+    background-color: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px;
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    #matches {
+        overflow-x: auto;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
